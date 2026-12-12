@@ -10,9 +10,12 @@
 
 ```bash
 cd /home/ubuntuuser/work/2896-report-normalize
-python3 -m pytest -v                 # 91 passed
-python3 examples/demo.py             # 插入 / AC3 冲突 / AC4 拒改，真实输出见 docs/run/demo.log
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   # 依赖只有 SQLAlchemy 2.x 与 pytest
+.venv/bin/python -m pytest -v        # 91 passed（本机实测，见 docs/run/pytest.log）
+.venv/bin/python examples/demo.py    # 插入 / AC3 冲突 / AC4 拒改，真实输出见 docs/run/demo.log
 ```
+
+> 注意：本机系统 Python 未装 SQLAlchemy，必须用上面的虚拟环境跑；`.venv` 不随仓库分发。
 
 ## 目录结构
 

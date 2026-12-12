@@ -1,11 +1,9 @@
 ============================= test session starts ==============================
-platform linux -- Python 3.12.13, pytest-9.1.1, pluggy-1.6.0 -- /home/ubuntuuser/.hermes/hermes-agent/venv/bin/python3
+platform linux -- Python 3.12.13, pytest-9.2.0, pluggy-1.7.0 -- /home/ubuntuuser/work/2896-report-normalize/.venv/bin/python
 cachedir: .pytest_cache
 rootdir: /home/ubuntuuser/work/2896-report-normalize
 configfile: pytest.ini
 testpaths: tests
-plugins: asyncio-1.5.0, anyio-4.13.0
-asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
 collecting ... collected 91 items
 
 tests/test_ac1_normalize.py::test_ac1_two_candidates_produce_identical_key PASSED [  1%]
@@ -100,4 +98,4 @@ tests/test_normalize_rules.py::test_invalid_input_raises[123] PASSED     [ 97%]
 tests/test_normalize_rules.py::test_suffix_not_stripped_when_it_is_the_whole_name PASSED [ 98%]
 tests/test_normalize_rules.py::test_casefold_handles_german_sharp_s PASSED [100%]
 
-============================== 91 passed in 0.53s ==============================
+============================== 91 passed in 0.45s ==============================
