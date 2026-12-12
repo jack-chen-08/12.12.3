@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+docs/run/*.sqlite3
+docs/run/*.sqlite3-journal
+*.egg-info/
+.venv/

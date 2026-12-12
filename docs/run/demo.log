@@ -1,0 +1,4 @@
+AC1: 示例科技(甲) == 示例科技(甲)
+inserted: <ReportRecord id=1 key='示例科技(甲)' active=True reported_at=datetime.datetime(2026, 12, 12, 10, 0, tzinfo=datetime.timezone.utc)>
+AC3 OK: duplicate active key rejected -> IntegrityError
+AC4 OK: reported_at update rejected -> ImmutableReportedAtError
